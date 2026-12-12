@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0009-palindrome-number](https://github.com/GawaliAyush/DSA/tree/main/0009-palindrome-number/) | Easy |
 | [0189-rotate-array](https://github.com/GawaliAyush/DSA/tree/main/0189-rotate-array/) | Medium |
 | [0268-missing-number](https://github.com/GawaliAyush/DSA/tree/main/0268-missing-number/) | Easy |
+| [0507-perfect-number](https://github.com/GawaliAyush/DSA/tree/main/0507-perfect-number/) | Easy |
 | [0509-fibonacci-number](https://github.com/GawaliAyush/DSA/tree/master/0509-fibonacci-number) |
 | [2965-find-missing-and-repeated-values](https://github.com/GawaliAyush/DSA/tree/main/2965-find-missing-and-repeated-values/) | Easy |
 ## Dynamic Programming
